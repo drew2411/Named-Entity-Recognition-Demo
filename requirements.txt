@@ -1,0 +1,6 @@
+kagglehub
+ipykernel
+pandas
+numpy
+scikit-learn
+sklearn_crfsuite
